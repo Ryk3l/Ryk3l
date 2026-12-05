@@ -1,7 +1,6 @@
 # Olá, eu sou Gabriel Ryquelme 👋
 
-**Desenvolvedor de sistemas** · Paranavaí, PR
-
+**Desenvolvedor de sistemas**
 Sistemas sob medida, automações e sites. Começo entendendo o processo e as pessoas — depois escrevo o código. Gosto de entregar algo que funcione sem manual.
 
 [![Site](https://img.shields.io/badge/site-ryquelme.com.br-D9A05B?style=flat-square&logo=googlechrome&logoColor=white)](https://ryquelme.com.br)
