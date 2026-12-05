@@ -6,7 +6,7 @@ Sistemas sob medida, automações e sites. Começo entendendo o processo e as pe
 
 [![Site](https://img.shields.io/badge/site-ryquelme.com.br-D9A05B?style=flat-square&logo=googlechrome&logoColor=white)](https://ryquelme.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel%20Ryquelme-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-ryquelme-6548702b5)
-[![E-mail](https://img.shields.io/badge/e--mail-ryquelme.reymam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ryquelme.reymam@gmail.com)
+[![Contato](https://img.shields.io/badge/contato-fale%20comigo-D9A05B?style=flat-square&logo=whatsapp&logoColor=white)](https://ryquelme.com.br/#contato)
 
 ---
 
@@ -49,4 +49,4 @@ Sistemas sob medida, automações e sites. Começo entendendo o processo e as pe
 
 - 🌐 [ryquelme.com.br](https://ryquelme.com.br)
 - 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-ryquelme-6548702b5)
-- ✉️ [ryquelme.reymam@gmail.com](mailto:ryquelme.reymam@gmail.com)
+- 📬 [Fale comigo](https://ryquelme.com.br/#contato)
