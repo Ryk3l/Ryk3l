@@ -29,7 +29,7 @@ Sistemas sob medida, automações e sites. Começo entendendo o processo e as pe
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Motion](https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 **Back-end**
@@ -62,9 +62,9 @@ Sistemas sob medida, automações e sites. Começo entendendo o processo e as pe
 
 **Automação & IA**
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Jsoup](https://img.shields.io/badge/Jsoup-2C4A52?style=flat-square&logo=java&logoColor=white)
+![Jsoup](https://img.shields.io/badge/Jsoup-2C4A52?style=flat-square&logo=openjdk&logoColor=white)
 ![Apache POI](https://img.shields.io/badge/Apache_POI-D22128?style=flat-square&logo=apache&logoColor=white)
 ![PDFBox](https://img.shields.io/badge/PDFBox-D22128?style=flat-square&logo=apache&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
